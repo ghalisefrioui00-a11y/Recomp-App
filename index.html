@@ -775,7 +775,7 @@ async function estimateAI(k){
   btn.textContent="…"; btn.disabled=true;
   try{
     const sys = 'You estimate meal nutrition. Reply with ONLY a JSON object: {"kcal":int,"p":int,"c":int,"f":int} where p=protein g, c=carbs g, f=fat g, for ONE realistic serving of the described meal unless a quantity is given. Assume Moroccan/Mediterranean context when ambiguous. No markdown, no other text.';
-    const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",{
+    const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",{
       method:"POST",
       headers:{
         "Content-Type":"application/json",
